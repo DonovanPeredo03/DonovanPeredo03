@@ -1,67 +1,98 @@
-<h1 align="center">
-Hi 👋 I'm Samuel Donovan Peredo Jiménez
-</h1>
+<h1 align="center">Hi 👋, I'm Samuel Donovan Peredo Jiménez</h1>
 
 <h3 align="center">
 Computer Science Student • Backend Developer • Data Intelligence
 </h3>
 
 <p align="center">
-Passionate about building scalable backend systems, cloud applications, and AI-powered software solutions.
+Passionate about Backend Development, Artificial Intelligence, Cloud Computing and building software that solves real-world problems.
 </p>
 
 <p align="center">
-Seeking Software Engineering, Backend, or Data Internships.
+Currently seeking Software Engineering, Backend and Data Internships.
 </p>
 
 ---
 
-# 👨‍💻 About Me
+## 👨‍💻 About Me
 
-I'm a **Computer Science student** at the **University of Guadalajara (UDG)** with a strong interest in **Backend Development**, **Cloud Computing**, **Artificial Intelligence**, and **Data Intelligence**.
+I'm a **Computer Science student** at the **University of Guadalajara (UDG)** passionate about designing scalable software solutions and continuously learning modern technologies.
 
-I enjoy designing scalable software solutions, building RESTful APIs, working with cloud technologies, and solving real-world problems through software engineering.
+My primary interests include:
 
-Currently, I'm focused on strengthening my backend engineering skills while developing production-ready applications and expanding my knowledge of modern cloud architectures.
+- Backend Development
+- Cloud Computing
+- Artificial Intelligence
+- Data Intelligence
+- Software Engineering
+
+I enjoy building complete applications, designing RESTful APIs, working with cloud services, and creating software that provides practical value to users.
+
+Currently, I'm expanding my knowledge in **Backend Engineering**, **AWS Cloud**, **Machine Learning**, and **Data Analytics** while building real-world projects.
 
 ---
 
-# 🚀 Tech Stack
+## 🚀 Tech Stack
 
-### Languages
+### 💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,js,python,dart,mysql" />
+<img src="https://skillicons.dev/icons?i=java,js,python,dart" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
-### Backend
+---
+
+### ⚙️ Backend
 
 <p>
 <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
-### Frontend
+- REST APIs
+- JWT Authentication
+- RBAC
+- bcrypt
+
+---
+
+### 🎨 Frontend
 
 <p>
 <img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css" />
 </p>
 
-### Mobile
+---
+
+### 📱 Mobile
 
 <p>
 <img src="https://skillicons.dev/icons?i=flutter" />
 </p>
 
-### Databases
+---
+
+### 🗄️ Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+<img src="https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white"/>
 </p>
 
-### Cloud & DevOps
+---
+
+### ☁️ Cloud
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,terraform,git,github,postman,vscode" />
+<img src="https://skillicons.dev/icons?i=aws,terraform" />
+</p>
+
+---
+
+### 🛠️ Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 </p>
 
 ---
@@ -70,14 +101,18 @@ Currently, I'm focused on strengthening my backend engineering skills while deve
 
 ## 📦 Inventory Management System
 
-A full-stack inventory management platform developed for **Grupo Mandala** using **React**, **Node.js**, **Express**, and **MongoDB Atlas**.
+**Full-stack inventory management platform developed for Grupo Mandala.**
+
+**Technologies**
+
+React • Node.js • Express • MongoDB Atlas • JWT • Tailwind CSS
 
 **Highlights**
 
 - JWT Authentication
 - Role-Based Access Control (RBAC)
-- RESTful API
-- Inventory transfers between branches
+- Inventory management across multiple branches
+- Inventory transfer workflow
 - Production deployment
 
 🔗 https://github.com/DonovanPeredo03/inventario-transferencias
@@ -86,15 +121,19 @@ A full-stack inventory management platform developed for **Grupo Mandala** using
 
 ## 🤖 Government Services AI Assistant
 
-AI-powered assistant developed with **Node.js**, **Express**, and **Google Gemini AI** to help users access government services through natural language conversations.
+**AI-powered virtual assistant built with Google Gemini AI.**
+
+**Technologies**
+
+Node.js • Express • Google Gemini API • JavaScript
 
 **Highlights**
 
-- Google Gemini API
-- AI Chat
+- Natural language conversations
+- AI-powered responses
 - Speech Synthesis
-- PDF Export
-- Responsive UI
+- PDF export
+- Modular backend architecture
 
 🔗 https://github.com/DonovanPeredo03/chatbot-tramites
 
@@ -102,16 +141,19 @@ AI-powered assistant developed with **Node.js**, **Express**, and **Google Gemin
 
 ## 📱 MemoCare
 
-Flutter mobile application designed to support Alzheimer's patients through accessibility features, AI assistance, and cognitive exercises.
+**Flutter mobile application supporting Alzheimer's patients through accessibility and AI.**
+
+**Technologies**
+
+Flutter • Dart • Gemini AI • Speech-to-Text • Text-to-Speech
 
 **Highlights**
 
-- Flutter
-- Gemini AI
-- Speech-to-Text
-- Text-to-Speech
-- Accessibility
-- Geolocation
+- AI Assistant
+- Accessibility-first design
+- Medication reminders
+- Emergency features
+- Cognitive memory games
 
 🔗 https://github.com/DonovanPeredo03/memocare
 
@@ -119,21 +161,24 @@ Flutter mobile application designed to support Alzheimer's patients through acce
 
 ## ☁️ Retro Microblog
 
-Serverless cloud application deployed on AWS using **Amazon S3**, **AWS Lambda**, **API Gateway**, and **Terraform**.
+**Serverless application deployed on Amazon Web Services.**
+
+**Technologies**
+
+AWS Lambda • API Gateway • Amazon S3 • Terraform
 
 **Highlights**
 
-- AWS Lambda
-- API Gateway
-- Amazon S3
-- Terraform
 - Serverless Architecture
+- Cloud-native deployment
+- Infrastructure as Code
+- Static website hosting
 
 🔗 https://github.com/DonovanPeredo03/microblog-retro
 
 ---
 
-# 📈 GitHub Stats
+# 📊 GitHub Stats
 
 <p align="center">
 
@@ -143,14 +188,20 @@ Serverless cloud application deployed on AWS using **Amazon S3**, **AWS Lambda**
 
 </p>
 
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=DonovanPeredo03&theme=github-dark&hide_border=true"/>
+
+</p>
+
 ---
 
 # 🌱 Currently Learning
 
 - Backend Software Engineering
 - Cloud Architecture with AWS
+- Machine Learning
 - Data Analytics
-- Machine Learning Fundamentals
 - Clean Architecture
 - Design Patterns
 - Docker
@@ -163,21 +214,21 @@ Serverless cloud application deployed on AWS using **Amazon S3**, **AWS Lambda**
 - Software Engineering Internship
 - Backend Development
 - Cloud Computing
-- Data Engineering
 - Artificial Intelligence
+- Data Engineering
 
 ---
 
-# 🤝 Connect With Me
+# 🤝 Let's Connect
 
 <p>
 
-<a href="https://www.linkedin.com/in/samuel-donovan-peredo-jimenez-16275b385/">
-LinkedIn
-</a>
+💼 LinkedIn
 
-<br>
+https://www.linkedin.com/in/samuel-donovan-peredo-jimenez-16275b385/
 
-📧 samuel.peredo0939@alumnos.udg.mx
+📧 Email
+
+samuel.peredo0939@alumnos.udg.mx
 
 </p>
